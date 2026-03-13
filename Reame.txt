@@ -1,0 +1,57 @@
+ 📥 DigiBost Universal Downloader
+
+ DigiBost Universal Downloader est un outil simple et puissant pour récupérer vos vidéos et musiques 
+ préférées en un clic.
+Développé pour être portable, il ne nécessite aucune installation complexe de logiciels tiers.
+
+> Développeur : Obed Mbokoso
+> Concept :Intégrité Sécurisée Active
+
+---
+
+Comment utiliser l'application ?
+
+L'utilisation a été simplifiée au maximum pour une expérience utilisateur fluide :
+
+Étape 1 : Copier le lien
+Allez sur votre plateforme préférée (YouTube, Facebook, TikTok, etc.) et copiez l'URL 
+de la vidéodans votre barre d'adresse.
+
+Étape 2 : Configurer le téléchargement
+Ouvrez SwiftDownloader.exe et :
+1. Collez le lien dans la barre centrale.
+2. Choisissez le format : Vidéo (MP4) ou Audio (MP3).
+3. Sélectionnez la qualité (ex: 1080p pour la haute définition).
+
+### Étape 3 : Choisir la destination
+Cliquez sur "Lancer le Téléchargement".
+Une fenêtre Windows s'ouvrira pour vous demander dans quel dossier enregistrer 
+votre fichier.
+
+Étape 4 : C'est prêt !
+Suivez la barre de progression. Une fois terminé,
+une notification vous alertera. 
+L'application affichera un code de sécurité SHA-256
+pour vous garantir que le fichier est complet et non corrompu.
+
+---
+
+Pourquoi utiliser DigiBost Universal Downloader ?
+
+Tout-en-un : Pas besoin d'installer Python ou FFmpeg, tout est inclus dans le fichier `.exe`.
+Haute Qualité: Supporte le téléchargement jusqu'en Full HD.
+Sécurité Maximale: Chaque téléchargement est vérifié par une empreinte numérique 
+(Hash) pour assurer l'intégrité des données.
+Interface Intuitive: Design moderne en "Dark Mode" pour un confort visuel optimal.
+
+---
+
+ Fiche Technique (Pour les Curieux)
+
+Moteur de téléchargement** : yt-dlp.
+Traitement Multimédia: imageio-ffmpeg (intégré).
+Interface: CustomTkinter.
+Sécurité: Algorithme de hachage SHA-256.
+
+---
+*© 2026 - Obed Mbokoso | STEM5 - Technologie au service du développement.
